@@ -12,13 +12,12 @@ const startServer = async () => {
     await connectDB();
 
     app.on("error", (error) => {
-      // to check if there are any errors
+      
       console.log("ERROR", error);
       throw error;
     });
 
     app.listen(process.env.PORT || 8000, () => {
-      // app will listen
       console.log(` Server is running at port :     
             ${process.env.PORT}`);
     });
